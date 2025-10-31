@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soal 2 UTS PWD</title>
+  <style>
+    body {
+      background-color: yellow;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .header {
+      margin-top: 20px;
+    }
+
+    .title-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 5px;
+    }
+
+    .logo {
+      width: 80px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    .title-text {
+      text-align: center;
+      margin-left: 10px;
+    }
+
+    .title-line1,
+    .title-line2 {
+      color: blue;
+      font-size: 24pt;
+      font-weight: bold;
+      line-height: 1.1;
+    }
+
+    /* ===== ALAMAT ===== */
+    .address {
+      color: red;
+      font-size: 18pt;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* ===== GARIS PEMISAH ===== */
+    hr {
+      border: none;
+      height: 5px;
+      background-color: navy;
+      width: 90%;
+      margin: 10px auto;
+    }
+
+    /* ===== KONTEN ===== */
+    .content-area {
+      width: 700px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px auto;
+    }
+
+    th,
+    td {
+      border: 2px double black;
+      padding: 8px;
+      text-align: left;
+    }
+
+    /* ===== DAFTAR ===== */
+    ol {
+      margin-left: 35px;
+      font-size: 16px;
+    }
+
+    /* ===== TOMBOL SIMPAN ===== */
+    .simpan-button-wrapper {
+      margin: 15px 0;
+      text-align: center;
+      width: 100%;
+    }
+
+    button {
+      padding:7px 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border: 1px solid black;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    button:hover {
+      background-color: lightgray;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <div class="header">
+    <div class="title-container">
+      <img src="logounindra.png" alt="Logo UNINDRA" class="logo">
+      <div class="title-text">
+        <div class="title-line1">UNIVERSITAS INDRAPRASTA PGRI</div>
+        <div class="title-line2">(UNINDRA)</div>
+      </div>
+    </div>
+
+    <div class="address" style="text-align:center; margin-top:5px;">
+      <marquee behavior="alternate" direction="left" scrollamount="4">
+        <i style="color:red; font-size:18px;">
+          Jl. Nangka No.58 Tanjung Barat - JakSel
+        </i>
+      </marquee>
+    </div>
+  </div>
+
+  <!-- Garis -->
+  <hr>
+
+  <!-- ===== KONTEN ===== -->
+  <div class="content-area">
+    <table>
+      <tr>
+        <td style="width: 15%;"><strong>Nama</strong></td>
+        <td style="width: 3%;">:</td>
+        <td><input type="text" placeholder="Nama Anda masing-masing" style="width: 100%; border: none;"></td>
+      </tr>
+      <tr>
+        <td><strong>NPM</strong></td>
+        <td>:</td>
+        <td><input type="text" placeholder="NPM Anda masing-masing" style="width: 100%; border: none;"></td>
+      </tr>
+    </table>
+
+    <!-- FTIK -->
+    <div>
+      <p><strong>FTIK:</strong></p>
+      <ol type="A">
+        <li>Informatika</li>
+        <li>Teknik Arsitektur</li>
+        <li>Teknik Industri</li>
+      </ol>
+    </div>
+
+    
+    <div class="simpan-button-wrapper">
+      <button>SIMPAN</button>
+    </div>
+
+    
+    <div style="margin-top: 20px;">
+      <p><strong>MIPA:</strong></p>
+      <ol type="I">
+        <li>Matematika</li>
+        <li>Fisika</li>
+        <li>Biologi</li>
+      </ol>
+    </div>
+  </div>
+
+</body>
+</html>
